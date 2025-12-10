@@ -1,8 +1,7 @@
 node_modules/
-.env
 .DS_Store
 dist/
 coverage/
-.vscode/
 docker-compose.yml
 push_images.ps1
+config.bat
